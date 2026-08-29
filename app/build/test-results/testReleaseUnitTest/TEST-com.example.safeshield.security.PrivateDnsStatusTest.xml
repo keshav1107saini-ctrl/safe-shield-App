@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.safeshield.security.PrivateDnsStatusTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-08-24T11:49:56" hostname="KESHAV" time="0.002">
+  <properties/>
+  <testcase name="testDnsLabel_hostname_showsConfigured" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <testcase name="testDnsLabel_doesNotFakeActive_whenOff" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <testcase name="testDnsLabel_off_showsOff" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <testcase name="testDnsLabel_doesNotFakeActive_whenNull" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <testcase name="testDnsLabel_null_showsUnknown" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <testcase name="testDnsLabel_opportunistic_showsSystemControlled" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <testcase name="testDnsLabel_unknown_showsUnknown" classname="com.example.safeshield.security.PrivateDnsStatusTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

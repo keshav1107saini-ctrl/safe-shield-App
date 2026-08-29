@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">SafeShield</string>
+    <string name="title_dashboard">SafeShield Security Dashboard</string>
+    <string name="status_active">Protection: ACTIVE</string>
+    <string name="status_paused">Protection: PAUSED</string>
+    <string name="risk_title">Overall System Risk</string>
+    <string name="risk_safe">SAFE</string>
+    <string name="risk_suspicious">SUSPICIOUS</string>
+    <string name="risk_dangerous">DANGEROUS</string>
+    <string name="btn_scan">RUN SCAN</string>
+    <string name="btn_toggle_protection">TOGGLE PROTECTION</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="privacy_status_title">Privacy Safeguards</string>
+    <string name="privacy_text">Privacy-first design active. No files or screen contents are stored permanently or uploaded to any server. Analysis runs completely offline on device.</string>
+    <string name="settings_title">SafeShield Settings (Prototype)</string>
+    <string name="recent_events_title">Recent Security Events</string>
+    <string name="no_recent_events">No recent threats detected.</string>
+    <string name="perm_explanation_title">Sensitive Permissions</string>
+    <string name="perm_explanation_text">No sensitive permissions (like Accessibility or Screen Monitoring) are active or requested in this prototype phase. Future features will explicitly prompt and explain permissions before use.</string>
+    
+    <!-- Phase 2 Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Scanner tab labels -->
+    <string name="tab_message">Message</string>
+    <string name="tab_url">URL</string>
+    <string name="tab_apps">Permissions</string>
+
+    <!-- Scanning details -->
+    <string name="btn_clear_history">Clear History</string>
+    <string name="msg_input_hint">Enter or paste suspicious message content here...</string>
+    <string name="url_input_hint">Enter or paste suspicious URL here (e.g. http://example.com)...</string>
+    <string name="btn_analyze">Analyze Risks</string>
+    <string name="btn_scan_again">Scan Again</string>
+    <string name="btn_view_details">View Details</string>
+    <string name="text_history_empty">No scans have been performed yet. Your scan history is completely offline and private.</string>
+    
+    <!-- Risk Labels -->
+    <string name="risk_low">LOW</string>
+    <string name="risk_medium">MEDIUM</string>
+    <string name="risk_high">HIGH</string>
+    <string name="risk_critical">CRITICAL</string>
+    <!-- Accessibility Service Description -->
+    <string name="accessibility_service_description">SafeShield analyzes on-screen text in real time to protect against phishing, scams, and malicious links. No screen content is stored or uploaded.</string>
+</resources>

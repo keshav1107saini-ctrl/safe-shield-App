@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SafeShield">
+        
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Notification Listener Service -->
+        <service
+            android:name=".service.NotificationScannerService"
+            android:label="SafeShield Notification Scanner"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- Internet Protection: Private DNS (no VPN service required) -->
+
+        <!-- Downloads Monitor Service -->
+        <service
+            android:name=".service.DownloadMonitorService"
+            android:exported="false" />
+
+        <!-- Accessibility Screen Monitor Service -->
+        <service
+            android:name=".service.ScreenContentProtectionService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:label="SafeShield Screen Monitor"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <!-- Threat Warning Overlay Activity -->
+        <activity
+            android:name=".ui.ThreatWarningActivity"
+            android:theme="@style/Theme.AppCompat.Dialog"
+            android:exported="false" />
+    </application>
+
+</manifest>

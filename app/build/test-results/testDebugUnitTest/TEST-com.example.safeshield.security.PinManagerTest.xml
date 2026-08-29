@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.safeshield.security.PinManagerTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-08-24T11:49:37" hostname="KESHAV" time="3.803">
+  <properties/>
+  <testcase name="testSetPin_succeedsForValidPin" classname="com.example.safeshield.security.PinManagerTest" time="0.13"/>
+  <testcase name="testVerifyPin_locksOutAfter5Attempts" classname="com.example.safeshield.security.PinManagerTest" time="0.81"/>
+  <testcase name="testClearPin_removesHashAndDisablesLock" classname="com.example.safeshield.security.PinManagerTest" time="0.136"/>
+  <testcase name="testStoredHash_isNotPlaintext" classname="com.example.safeshield.security.PinManagerTest" time="0.131"/>
+  <testcase name="testVerifyPin_noPin_returnsNoPin" classname="com.example.safeshield.security.PinManagerTest" time="0.0"/>
+  <testcase name="testVerifyPin_wrongPin_returnsFailure" classname="com.example.safeshield.security.PinManagerTest" time="0.253"/>
+  <testcase name="testSaltIsUnique_forSamePinSetTwice" classname="com.example.safeshield.security.PinManagerTest" time="0.248"/>
+  <testcase name="testClearPin_thenSetNewPin_works" classname="com.example.safeshield.security.PinManagerTest" time="0.49"/>
+  <testcase name="testSetPin_failsForNull" classname="com.example.safeshield.security.PinManagerTest" time="0.0"/>
+  <testcase name="testSetPin_succeedsFor8DigitBoundary" classname="com.example.safeshield.security.PinManagerTest" time="0.125"/>
+  <testcase name="testVerifyPin_correctPinResetsFailCount" classname="com.example.safeshield.security.PinManagerTest" time="0.494"/>
+  <testcase name="testSetPin_failsForTooShort" classname="com.example.safeshield.security.PinManagerTest" time="0.001"/>
+  <testcase name="testVerifyPin_attemptsRemainingDecrements" classname="com.example.safeshield.security.PinManagerTest" time="0.368"/>
+  <testcase name="testDifferentPins_produceDifferentHashes" classname="com.example.safeshield.security.PinManagerTest" time="0.246"/>
+  <testcase name="testGetRemainingLockoutMs_zeroWhenNotLockedOut" classname="com.example.safeshield.security.PinManagerTest" time="0.123"/>
+  <testcase name="testVerifyPin_correctPin_returnsSuccess" classname="com.example.safeshield.security.PinManagerTest" time="0.244"/>
+  <testcase name="testSetPin_failsForTooLong" classname="com.example.safeshield.security.PinManagerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

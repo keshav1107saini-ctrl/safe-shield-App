@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\menu_navigation_menu.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\menu\\navigation_menu.xml"
+    },
+    {
+        "merged": "com.example.safeshield.app-merged_res-28:/layout_activity_main.xml.flat",
+        "source": "com.example.safeshield.app-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_item_security_event.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\item_security_event.xml"
+    },
+    {
+        "merged": "com.example.safeshield.app-merged_res-28:/drawable_bg_input_field.xml.flat",
+        "source": "com.example.safeshield.app-main-30:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-xxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_fragment_scan_result.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\fragment_scan_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-hdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\color_nav_item_color.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\color\\nav_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_fragment_scan.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\fragment_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\drawable_circle_score_bg.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\drawable\\circle_score_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-mdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_fragment_history.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\drawable_ic_shield_scan.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\drawable\\ic_shield_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_item_indicator.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\item_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\mipmap-xhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_item_app_permission.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\item_app_permission.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\layout_activity_threat_warning.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\layout\\activity_threat_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-merged_res-28:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.10\\com.example.safeshield.app-main-30:\\drawable\\ic_home.xml"
+    }
+]

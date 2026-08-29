@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardBackgroundColor="@color/card_bg"
+    app:cardElevation="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="top">
+
+        <!-- Bullet Indicator -->
+        <View
+            android:id="@+id/v_ind_bullet"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:background="@drawable/circle_score_bg"
+            android:layout_marginTop="3dp"
+            android:layout_marginEnd="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_ind_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Indicator Title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_ind_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Explanation of why this indicator was flagged and why it constitutes a potential threat vector."
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp"
+                android:lineSpacingMultiplier="1.1" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

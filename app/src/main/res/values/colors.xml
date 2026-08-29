@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0F1642</color>
+    <color name="accent">#00B0FF</color>
+    <color name="background">#121824</color>
+    <color name="card_bg">#1C2434</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#90A4AE</color>
+    
+    <!-- Threat status colors -->
+    <color name="color_safe">#00C853</color>
+    <color name="color_suspicious">#FFD600</color>
+    <color name="color_dangerous">#FF6D00</color>
+    
+    <color name="color_low">#00C853</color>
+    <color name="color_medium">#FFB300</color>
+    <color name="color_high">#FF5722</color>
+    <color name="color_critical">#D50000</color>
+    
+    <!-- Accent and details -->
+    <color name="divider">#263238</color>
+</resources>

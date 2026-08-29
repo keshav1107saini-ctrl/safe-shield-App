@@ -1,0 +1,157 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.safeshield"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:4:5-77
+11-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:5:5-67
+12-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:5:22-64
+13
+14    <permission
+14-->[androidx.core:core:1.9.0] C:\Users\DELL\.gradle\caches\8.10\transforms\df999d8573841980540d5854fe2ca752\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+15        android:name="com.example.safeshield.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.9.0] C:\Users\DELL\.gradle\caches\8.10\transforms\df999d8573841980540d5854fe2ca752\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.9.0] C:\Users\DELL\.gradle\caches\8.10\transforms\df999d8573841980540d5854fe2ca752\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.example.safeshield.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.9.0] C:\Users\DELL\.gradle\caches\8.10\transforms\df999d8573841980540d5854fe2ca752\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.9.0] C:\Users\DELL\.gradle\caches\8.10\transforms\df999d8573841980540d5854fe2ca752\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:7:5-62:19
+21        android:allowBackup="true"
+21-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.9.0] C:\Users\DELL\.gradle\caches\8.10\transforms\df999d8573841980540d5854fe2ca752\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:icon="@mipmap/ic_launcher"
+25-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:9:9-43
+26        android:label="@string/app_name"
+26-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:11:9-41
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:10:9-54
+28        android:supportsRtl="true"
+28-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:12:9-35
+29        android:testOnly="true"
+30        android:theme="@style/Theme.SafeShield" >
+30-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:13:9-48
+31        <activity
+31-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:15:9-23:20
+32            android:name="com.example.safeshield.ui.MainActivity"
+32-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:16:13-44
+33            android:exported="true"
+33-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:17:13-36
+34            android:launchMode="singleTop" >
+34-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:18:13-43
+35            <intent-filter>
+35-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:19:13-22:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:20:17-69
+36-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:20:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:21:17-77
+38-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:21:27-74
+39            </intent-filter>
+40        </activity>
+41
+42        <!-- Notification Listener Service -->
+43        <service
+43-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:26:9-34:19
+44            android:name="com.example.safeshield.service.NotificationScannerService"
+44-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:27:13-63
+45            android:exported="true"
+45-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:30:13-36
+46            android:label="SafeShield Notification Scanner"
+46-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:28:13-60
+47            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+47-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:29:13-87
+48            <intent-filter>
+48-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:31:13-33:29
+49                <action android:name="android.service.notification.NotificationListenerService" />
+49-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:32:17-99
+49-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:32:25-96
+50            </intent-filter>
+51        </service>
+52
+53        <!-- Internet Protection: Private DNS (no VPN service required) -->
+54
+55
+56        <!-- Downloads Monitor Service -->
+57        <service
+57-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:39:9-41:40
+58            android:name="com.example.safeshield.service.DownloadMonitorService"
+58-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:40:13-59
+59            android:exported="false" />
+59-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:41:13-37
+60
+61        <!-- Accessibility Screen Monitor Service -->
+62        <service
+62-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:44:9-55:19
+63            android:name="com.example.safeshield.service.ScreenContentProtectionService"
+63-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:45:13-67
+64            android:exported="true"
+64-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:48:13-36
+65            android:label="SafeShield Screen Monitor"
+65-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:47:13-54
+66            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+66-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:46:13-79
+67            <intent-filter>
+67-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:49:13-51:29
+68                <action android:name="android.accessibilityservice.AccessibilityService" />
+68-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:50:17-92
+68-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:50:25-89
+69            </intent-filter>
+70
+71            <meta-data
+71-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:52:13-54:72
+72                android:name="android.accessibilityservice"
+72-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:53:17-60
+73                android:resource="@xml/accessibility_service_config" />
+73-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:54:17-69
+74        </service>
+75
+76        <!-- Threat Warning Overlay Activity -->
+77        <activity
+77-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:58:9-61:40
+78            android:name="com.example.safeshield.ui.ThreatWarningActivity"
+78-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:59:13-53
+79            android:exported="false"
+79-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:61:13-37
+80            android:theme="@style/Theme.AppCompat.Dialog" />
+80-->C:\Users\DELL\Desktop\project\app\src\main\AndroidManifest.xml:60:13-58
+81
+82        <provider
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+83            android:name="androidx.startup.InitializationProvider"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+84            android:authorities="com.example.safeshield.androidx-startup"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+85            android:exported="false" >
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.10\transforms\5131e1c361d3d0b2566178e672e3a0f1\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\DELL\.gradle\caches\8.10\transforms\e3604b66b46bfb7e2eee9a78555b226a\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\DELL\.gradle\caches\8.10\transforms\e3604b66b46bfb7e2eee9a78555b226a\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\DELL\.gradle\caches\8.10\transforms\e3604b66b46bfb7e2eee9a78555b226a\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+92        </provider>
+93    </application>
+94
+95</manifest>
